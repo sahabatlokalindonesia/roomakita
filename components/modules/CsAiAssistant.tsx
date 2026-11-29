@@ -220,7 +220,7 @@ export function CsAiAssistant() {
               <button
                 key={t.id}
                 onClick={() => ask(t.question)}
-                className="px-2 py-0.5 rounded bg-white hover:bg-[#E0F2FE] border border-[#E2E8F0] text-[11px] font-medium text-[#0F172A] whitespace-nowrap cursor-pointer shrink-0"
+                className="px-2 py-0.5 rounded bg-white hover:bg-[#F8FAFC] border border-[#E2E8F0] text-[11px] font-medium text-[#0F172A] whitespace-nowrap cursor-pointer shrink-0"
               >
                 {t.title}
               </button>
@@ -261,7 +261,7 @@ export function CsAiAssistant() {
                   <button
                     key={i}
                     onClick={() => ask(p)}
-                    className="p-2 rounded bg-[#F8FAFC] hover:bg-[#E0F2FE] border border-[#E2E8F0] text-left text-[11px] text-[#0F172A] flex justify-between cursor-pointer"
+                    className="p-2 rounded bg-[#F8FAFC] hover:bg-[#F8FAFC] border border-[#E2E8F0] text-left text-[11px] text-[#0F172A] flex justify-between cursor-pointer"
                   >
                     <span className={i === 0 ? "font-bold text-[#0099E5]" : ""}>{p}</span>
                     <ChevronRight className="w-3.5 h-3.5 text-[#94A3B8]" />
@@ -285,7 +285,7 @@ export function CsAiAssistant() {
               <button
                 key={idx}
                 onClick={() => ask(chip)}
-                className="px-2 py-0.5 rounded bg-white hover:bg-[#E0F2FE] border border-[#CBD5E1] text-[10px] text-[#0F172A] cursor-pointer shrink-0"
+                className="px-2 py-0.5 rounded bg-white hover:bg-[#F8FAFC] border border-[#CBD5E1] text-[10px] text-[#0F172A] cursor-pointer shrink-0"
               >
                 {chip}
               </button>

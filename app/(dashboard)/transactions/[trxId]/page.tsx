@@ -47,7 +47,7 @@ export default async function TransactionDetailPage({
           <span className="text-[#0F172A] font-semibold">Transaksi #{transaction.id}</span>
         </div>
 
-        <span className="px-2.5 py-1 rounded text-xs font-semibold bg-[#E0F2FE] text-[#006397] border border-[#BAE6FD]">
+        <span className="px-2.5 py-1 rounded text-xs font-semibold bg-[#F8FAFC] text-[#006397] border border-[#E2E8F0]">
           Status: {currentStageInfo.title} ({currentStageInfo.stepNumber}/8)
         </span>
       </div>

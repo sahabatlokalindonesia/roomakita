@@ -26,7 +26,7 @@ export default function UpgradeLicensePage() {
     <div className="flex flex-col gap-6 w-full max-w-4xl mx-auto">
       {/* Page Header */}
       <div className="text-center flex flex-col items-center gap-2">
-        <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#E0F2FE] text-[#006397] text-xs font-semibold border border-[#BAE6FD]">
+        <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-[#F8FAFC] text-[#006397] text-xs font-semibold border border-[#E2E8F0]">
           <Zap className="w-3.5 h-3.5 text-[#0099E5]" />
           Upgrade Lisensi Kemitraan Properti
         </div>

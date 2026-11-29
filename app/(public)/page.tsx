@@ -21,7 +21,7 @@ import {
 
 export default function LandingPage() {
   const platformStats = getAllSiteplanStats();
-  const featuredProperties = INITIAL_PROPERTIES.slice(0, 6);
+  const featuredProperties = INITIAL_PROPERTIES.slice(0, 9);
   const cities = Array.from(new Set(INITIAL_PROPERTIES.map((p) => p.city).filter(Boolean))) as string[];
 
   return (
@@ -31,7 +31,7 @@ export default function LandingPage() {
       {/* Hero Section */}
       <section className="w-full bg-white border-b border-[#E2E8F0] py-12 md:py-16 px-4 md:px-8">
         <div className="max-w-[1440px] mx-auto flex flex-col items-center text-center gap-5">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded border border-[#E2E8F0] bg-[#F0F6FF] text-[#005CE6] text-xs font-semibold">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded border border-[#E2E8F0] bg-[#F8FAFC] text-[#005CE6] text-xs font-semibold">
             Platform Proptech &amp; Siteplan Digital Terintegrasi • Saloka Group
           </div>
 
@@ -84,7 +84,7 @@ export default function LandingPage() {
           <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
             <Link
               href="/listing/prop-slk-b3-12/siteplan"
-              className="px-4 py-2 rounded-md bg-white border border-[#005CE6]/30 hover:bg-[#F0F6FF] text-[#005CE6] text-xs font-semibold transition-colors flex items-center gap-1.5"
+              className="px-4 py-2 rounded-md bg-white border border-[#005CE6]/30 hover:bg-[#F8FAFC] text-[#005CE6] text-xs font-semibold transition-colors flex items-center gap-1.5"
             >
               <MapPin className="w-3.5 h-3.5" />
               Coba Siteplan Interaktif
@@ -179,7 +179,7 @@ export default function LandingPage() {
                       )}
                     </div>
                     <div className="absolute bottom-2.5 right-2.5">
-                      <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-white/95 text-[#0F172A] border border-[#E2E8F0]">
+                      <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-white text-[#0F172A] border border-[#E2E8F0]">
                         {stats.available} dari {stats.total} Kavling Tersedia
                       </span>
                     </div>
@@ -191,7 +191,7 @@ export default function LandingPage() {
                         {prop.developer}
                       </span>
                       {prop.city && (
-                        <span className="text-[10px] font-bold text-[#005CE6] bg-[#F0F6FF] px-1.5 py-0.5 rounded shrink-0">
+                        <span className="text-[10px] font-bold text-[#005CE6] bg-[#F8FAFC] px-1.5 py-0.5 rounded shrink-0">
                           {prop.city}
                         </span>
                       )}
@@ -226,7 +226,7 @@ export default function LandingPage() {
                     <div className="flex items-center gap-1.5">
                       <Link
                         href={`/listing/${prop.id}/siteplan`}
-                        className="px-2.5 py-1.5 rounded-md bg-[#F0F6FF] hover:bg-[#005CE6] text-[#005CE6] hover:text-white text-xs font-semibold border border-[#005CE6]/20 transition-colors"
+                        className="px-2.5 py-1.5 rounded-md bg-[#F8FAFC] hover:bg-[#005CE6] text-[#005CE6] hover:text-white text-xs font-semibold border border-[#005CE6]/20 transition-colors"
                       >
                         Siteplan
                       </Link>
@@ -259,7 +259,7 @@ export default function LandingPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-4 gap-5">
             <div className="p-5 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] flex flex-col gap-2">
-              <div className="w-8 h-8 rounded-md bg-[#F0F6FF] border border-[#005CE6]/20 text-[#005CE6] flex items-center justify-center font-bold text-xs">
+              <div className="w-8 h-8 rounded-md bg-[#F8FAFC] border border-[#005CE6]/20 text-[#005CE6] flex items-center justify-center font-bold text-xs">
                 <Building2 className="w-4 h-4" />
               </div>
               <h3 className="text-sm font-bold text-[#0F172A]">1. Pilih Kavling di Siteplan</h3>
@@ -269,7 +269,7 @@ export default function LandingPage() {
             </div>
 
             <div className="p-5 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] flex flex-col gap-2">
-              <div className="w-8 h-8 rounded-md bg-[#F0F6FF] border border-[#005CE6]/20 text-[#005CE6] flex items-center justify-center font-bold text-xs">
+              <div className="w-8 h-8 rounded-md bg-[#F8FAFC] border border-[#005CE6]/20 text-[#005CE6] flex items-center justify-center font-bold text-xs">
                 <Clock className="w-4 h-4" />
               </div>
               <h3 className="text-sm font-bold text-[#0F172A]">2. Booking &amp; Tahan 6 Bulan</h3>
@@ -279,7 +279,7 @@ export default function LandingPage() {
             </div>
 
             <div className="p-5 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] flex flex-col gap-2">
-              <div className="w-8 h-8 rounded-md bg-[#F0F6FF] border border-[#005CE6]/20 text-[#005CE6] flex items-center justify-center font-bold text-xs">
+              <div className="w-8 h-8 rounded-md bg-[#F8FAFC] border border-[#005CE6]/20 text-[#005CE6] flex items-center justify-center font-bold text-xs">
                 <CheckCircle2 className="w-4 h-4" />
               </div>
               <h3 className="text-sm font-bold text-[#0F172A]">3. Pelacakan KPR 8 Tahap</h3>
@@ -289,7 +289,7 @@ export default function LandingPage() {
             </div>
 
             <div className="p-5 rounded-lg border border-[#E2E8F0] bg-[#F8FAFC] flex flex-col gap-2">
-              <div className="w-8 h-8 rounded-md bg-[#F0F6FF] border border-[#005CE6]/20 text-[#005CE6] flex items-center justify-center font-bold text-xs">
+              <div className="w-8 h-8 rounded-md bg-[#F8FAFC] border border-[#005CE6]/20 text-[#005CE6] flex items-center justify-center font-bold text-xs">
                 <ShieldCheck className="w-4 h-4" />
               </div>
               <h3 className="text-sm font-bold text-[#0F172A]">4. Four-Eyes &amp; Komisi 5-Level</h3>

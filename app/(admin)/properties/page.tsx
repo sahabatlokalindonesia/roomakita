@@ -25,7 +25,7 @@ export default function AdminPropertiesPage() {
     <div className="flex flex-col gap-6 w-full">
       <div className="flex flex-col gap-1 pb-4 border-b border-[#E2E8F0]">
         <div className="flex items-center gap-2">
-          <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E0F2FE] text-[#006397] border border-[#BAE6FD]">
+          <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F8FAFC] text-[#006397] border border-[#E2E8F0]">
             Verifikasi Legalitas
           </span>
           <span className="text-xs text-[#64748B]">Legalitas Properti Developer</span>
@@ -86,7 +86,7 @@ export default function AdminPropertiesPage() {
                     <div className="inline-flex items-center gap-1.5">
                       <Link
                         href={`/listing/${p.id}/siteplan/builder`}
-                        className="px-2.5 py-1.5 rounded-md text-xs font-semibold bg-[#F0F6FF] text-[#005CE6] hover:bg-[#005CE6] hover:text-white border border-[#005CE6]/20 transition-colors inline-flex items-center gap-1"
+                        className="px-2.5 py-1.5 rounded-md text-xs font-semibold bg-[#F8FAFC] text-[#005CE6] hover:bg-[#005CE6] hover:text-white border border-[#005CE6]/20 transition-colors inline-flex items-center gap-1"
                       >
                         <MapPin className="w-3 h-3" /> Studio
                       </Link>

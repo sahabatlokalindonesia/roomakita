@@ -205,7 +205,7 @@ export function KprCalculator({ propertyPrice }: KprCalculatorProps) {
       </div>
 
       {/* Result Display Box */}
-      <div className="p-4 rounded-lg bg-[#E0F2FE]/40 border border-[#BAE6FD] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div className="p-4 rounded-lg bg-[#F8FAFC]/40 border border-[#E2E8F0] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
           <span className="text-[10px] font-semibold text-[#006397] uppercase tracking-tight block">
             Estimasi Angsuran Bulanan
@@ -216,7 +216,7 @@ export function KprCalculator({ propertyPrice }: KprCalculatorProps) {
           </div>
         </div>
 
-        <div className="text-left sm:text-right sm:border-l sm:border-[#BAE6FD] sm:pl-6">
+        <div className="text-left sm:text-right sm:border-l sm:border-[#E2E8F0] sm:pl-6">
           <span className="text-xs text-[#64748B] block">
             Saran Minimal Penghasilan Bersih (3x Cicilan)
           </span>

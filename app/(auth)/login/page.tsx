@@ -66,10 +66,48 @@ export default function LoginPage() {
   const [loading, setLoading] = useState(false);
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
 
+  const [salokaSsoId, setSalokaSsoId] = useState("saloka_sayyid");
+  const [ssoLoading, setSsoLoading] = useState(false);
+
   const routeByRole = (role: AuthSession["role"]) => {
     if (role === "ADMIN") return "/approvals";
     if (role === "DEVELOPER") return "/properties";
     return "/dashboard";
+  };
+
+  const handleSalokaSso = async (targetId?: string) => {
+    const idToAuth = (targetId || salokaSsoId).trim();
+    if (!idToAuth) {
+      setErrorMsg("Masukkan Saloka ID terlebih dahulu.");
+      return;
+    }
+    setErrorMsg(null);
+    setSsoLoading(true);
+    try {
+      const res = await fetch("/api/auth/saloka", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ salokaId: idToAuth }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.user) {
+        setErrorMsg(data.error || "Saloka ID tidak ditemukan.");
+        setSsoLoading(false);
+        return;
+      }
+      const session: AuthSession = {
+        salokaId: data.user.salokaId,
+        fullName: data.user.fullName,
+        role: data.user.role,
+        email: `${data.user.salokaId}@saloka.id`,
+        deskripsi: data.user.role === "ADMIN" ? "Admin Saloka Group" : "Akun Terhubung Saloka SSO",
+      };
+      setAuthSession(session);
+      router.push(routeByRole(session.role));
+    } catch {
+      setErrorMsg("Gagal terhubung ke endpoint SSO Saloka.");
+      setSsoLoading(false);
+    }
   };
 
   const handleLogin = (e: React.FormEvent) => {
@@ -117,7 +155,7 @@ export default function LoginPage() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-[#E2E8F0] gap-3">
           <div>
             <div className="flex items-center gap-2 mb-1">
-              <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E0F2FE] text-[#006397] border border-[#BAE6FD]">
+              <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-white text-[#005CE6] border border-[#E2E8F0]">
                 Portal Masuk & Panduan
               </span>
               <span className="text-xs text-[#64748B]">
@@ -232,6 +270,48 @@ export default function LoginPage() {
               </div>
             </form>
 
+            {/* Saloka SSO Login Section */}
+            <div className="border-t border-[#E2E8F0] pt-4 flex flex-col gap-2.5">
+              <div className="flex items-center justify-between">
+                <span className="text-[11px] font-bold text-[#0F172A] uppercase tracking-wider">
+                  Masuk dengan Akun Saloka (SSO)
+                </span>
+                <span className="text-[10px] font-semibold text-[#005CE6]">/api/auth/saloka</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <input
+                  type="text"
+                  value={salokaSsoId}
+                  onChange={(e) => setSalokaSsoId(e.target.value)}
+                  placeholder="Contoh: saloka_sayyid"
+                  className="flex-1 text-xs bg-[#F8FAFC] border border-[#E2E8F0] rounded-md px-3 py-2 text-[#0F172A] focus:outline-none focus:border-[#005CE6]"
+                />
+                <button
+                  type="button"
+                  disabled={ssoLoading}
+                  onClick={() => handleSalokaSso()}
+                  className="px-3 py-2 rounded-md bg-[#0F172A] hover:bg-[#1E293B] text-white text-xs font-semibold transition-colors cursor-pointer shrink-0"
+                >
+                  {ssoLoading ? "Memverifikasi..." : "Login SSO"}
+                </button>
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {["saloka_sayyid", "saloka_rudi", "saloka_budi", "admin_hendra"].map((sid) => (
+                  <button
+                    key={sid}
+                    type="button"
+                    onClick={() => {
+                      setSalokaSsoId(sid);
+                      handleSalokaSso(sid);
+                    }}
+                    className="px-2 py-1 rounded bg-[#F8FAFC] hover:bg-white border border-[#E2E8F0] hover:border-[#005CE6] text-[10px] font-semibold text-[#475569] hover:text-[#005CE6] cursor-pointer transition-colors"
+                  >
+                    @{sid}
+                  </button>
+                ))}
+              </div>
+            </div>
+
             {/* Compact Demo Accounts Section */}
             <div className="border-t border-[#E2E8F0] pt-4 flex flex-col gap-2.5">
               <div className="flex items-center justify-between">
@@ -280,7 +360,7 @@ export default function LoginPage() {
             <div className="bg-white rounded-lg border border-[#E2E8F0] p-6 shadow-xs flex flex-col gap-5">
               <div className="flex items-center justify-between pb-3 border-b border-[#E2E8F0]">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-8 h-8 rounded-md bg-[#E0F2FE] text-[#006397] flex items-center justify-center font-bold">
+                  <div className="w-8 h-8 rounded-md bg-[#F8FAFC] text-[#006397] flex items-center justify-center font-bold">
                     <FileText className="w-4 h-4" />
                   </div>
                   <div>
@@ -402,7 +482,7 @@ export default function LoginPage() {
               </div>
 
               {/* CS AI Banner Link */}
-              <div className="mt-2 p-3.5 rounded-lg bg-[#E0F2FE]/50 border border-[#BAE6FD] flex items-center justify-between gap-3">
+              <div className="mt-2 p-3.5 rounded-lg bg-[#F8FAFC]/50 border border-[#E2E8F0] flex items-center justify-between gap-3">
                 <div className="flex items-center gap-2.5">
                   <div className="w-7 h-7 rounded-md bg-[#0099E5] text-white flex items-center justify-center shrink-0">
                     <Bot className="w-4 h-4" />

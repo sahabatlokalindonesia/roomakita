@@ -66,7 +66,7 @@ export default function SupportTicketsPage() {
       <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-[#E2E8F0] gap-4">
         <div>
           <div className="flex items-center gap-2 mb-1 text-xs">
-            <span className="px-2 py-0.5 rounded font-bold bg-[#E0F2FE] text-[#006397] border border-[#BAE6FD]">
+            <span className="px-2 py-0.5 rounded font-bold bg-[#F8FAFC] text-[#006397] border border-[#E2E8F0]">
               Back-Office CS Service
             </span>
             <span className="text-[#64748B]">Role: Admin CS Service (Anisa Permata)</span>

@@ -25,7 +25,7 @@ export function ReferralTreeVisualizer() {
       <div className="flex flex-col lg:flex-row lg:items-center justify-between pb-4 border-b border-[#E2E8F0] gap-4">
         <div>
           <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1 text-[11px] font-bold text-[#006397] uppercase tracking-tight bg-[#E0F2FE] px-2 py-0.5 rounded border border-[#BAE6FD]">
+            <span className="inline-flex items-center gap-1 text-[11px] font-bold text-[#006397] uppercase tracking-tight bg-[#F8FAFC] px-2 py-0.5 rounded border border-[#E2E8F0]">
               <Layers className="w-3 h-3" />
               Silsilah Komisi 5-Level
             </span>

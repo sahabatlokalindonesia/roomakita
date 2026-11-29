@@ -101,8 +101,8 @@ export function Sidebar() {
               isAdmin
                 ? "bg-[#0F172A] text-white border-[#0F172A]"
                 : isDeveloper
-                ? "bg-[#F0F6FF] text-[#005CE6] border-[#005CE6]/30"
-                : "bg-sky-50 text-[#005CE6] border-sky-200"
+                ? "bg-[#F8FAFC] text-[#005CE6] border-[#005CE6]/30"
+                : "bg-[#F8FAFC] text-[#005CE6] border-[#E2E8F0]"
             }`}>
               {currentSession.role}
             </span>
@@ -121,7 +121,7 @@ export function Sidebar() {
                   className={cn(
                     "flex items-center gap-2.5 px-2.5 py-2 rounded-md text-xs font-medium transition-colors",
                     isActive
-                      ? "bg-[#F0F6FF] text-[#005CE6] font-bold border border-[#005CE6]/20"
+                      ? "bg-[#F8FAFC] text-[#005CE6] font-bold border border-[#005CE6]/20"
                       : "text-[#64748B] hover:text-[#0F172A] hover:bg-[#F8FAFC]"
                   )}
                 >
@@ -157,7 +157,7 @@ export function Sidebar() {
             <span className="text-[10px] text-[#64748B]">@{currentSession.salokaId}</span>
           </div>
           <span className={`text-[9px] font-extrabold px-1.5 py-0.5 rounded border uppercase ${
-            isAdmin ? "bg-[#0F172A] text-white border-[#0F172A]" : "bg-[#F0F6FF] text-[#005CE6] border-sky-200"
+            isAdmin ? "bg-[#0F172A] text-white border-[#0F172A]" : "bg-[#F8FAFC] text-[#005CE6] border-[#E2E8F0]"
           }`}>
             {currentSession.role}
           </span>

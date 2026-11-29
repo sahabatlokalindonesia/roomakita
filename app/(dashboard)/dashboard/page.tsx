@@ -89,7 +89,7 @@ export default function DashboardOverviewPage() {
             <h1 className="text-xl md:text-2xl font-bold text-[#0F172A] tracking-tight">
               Selamat Datang, {currentSession.fullName}
             </h1>
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs font-semibold bg-[#F0F6FF] text-[#005CE6] border border-[#005CE6]/20">
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded text-xs font-semibold bg-[#F8FAFC] text-[#005CE6] border border-[#005CE6]/20">
               <CheckCircle2 className="w-3.5 h-3.5 text-[#005CE6]" />
               {isDeveloper ? "Developer Partner Terverifikasi" : "Customer & Agency Partner"}
             </span>
@@ -231,7 +231,7 @@ export default function DashboardOverviewPage() {
             <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-3 border-b border-[#E2E8F0] gap-3">
               <div>
                 <div className="flex items-center gap-2">
-                  <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E0F2FE] text-[#006397] border border-[#BAE6FD]">
+                  <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F8FAFC] text-[#006397] border border-[#E2E8F0]">
                     Unit Prioritas Saloka
                   </span>
                   <span className="text-xs text-[#64748B]">ID: SLK-GR-B3-12</span>
@@ -275,7 +275,7 @@ export default function DashboardOverviewPage() {
           <div className="bg-white rounded-lg border border-[#E2E8F0] p-5 shadow-xs flex flex-col gap-4">
             <div className="flex items-start justify-between pb-3 border-b border-[#E2E8F0]">
               <div>
-                <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#006397] uppercase tracking-tight bg-[#E0F2FE] px-2 py-0.5 rounded border border-[#BAE6FD]">
+                <span className="inline-flex items-center gap-1 text-[10px] font-bold text-[#006397] uppercase tracking-tight bg-[#F8FAFC] px-2 py-0.5 rounded border border-[#E2E8F0]">
                   <Layers className="w-3 h-3" />
                   Komisi Berjenjang
                 </span>
@@ -374,7 +374,7 @@ export default function DashboardOverviewPage() {
               <p className="text-xs text-[#64748B]">Ringkasan real-time dari seluruh siteplan proyek yang Anda kelola</p>
             </div>
             <div className="flex items-center gap-2 text-xs font-bold">
-              <span className="px-2.5 py-1 rounded bg-[#F0F6FF] text-[#005CE6] border border-[#005CE6]/20">
+              <span className="px-2.5 py-1 rounded bg-[#F8FAFC] text-[#005CE6] border border-[#005CE6]/20">
                 {devTotals.available} Tersedia
               </span>
               <span className="px-2.5 py-1 rounded bg-[#F8FAFC] text-[#0F172A] border border-[#E2E8F0]">

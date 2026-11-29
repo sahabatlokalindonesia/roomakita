@@ -34,7 +34,7 @@ export default function ReferralNetworkPage() {
       <div className="bg-white rounded-lg border border-[#E2E8F0] p-5 shadow-xs flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
         <div>
           <div className="flex items-center gap-2 mb-1">
-            <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-[#E0F2FE] text-[#006397] border border-[#BAE6FD]">
+            <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F8FAFC] text-[#006397] border border-[#E2E8F0]">
               Jaringan Afiliasi
             </span>
             <span className="text-xs text-[#64748B]">Silsilah 5 Tingkat</span>

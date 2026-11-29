@@ -227,7 +227,7 @@ export default function CatalogPage() {
                   <div className="flex items-center gap-1.5">
                     <Link
                       href={`/listing/${prop.id}/siteplan`}
-                      className="px-2.5 py-1.5 rounded-md bg-[#F0F6FF] hover:bg-[#005CE6] text-[#005CE6] hover:text-white text-xs font-semibold border border-[#005CE6]/20 transition-colors flex items-center gap-1"
+                      className="px-2.5 py-1.5 rounded-md bg-[#F8FAFC] hover:bg-[#005CE6] text-[#005CE6] hover:text-white text-xs font-semibold border border-[#005CE6]/20 transition-colors flex items-center gap-1"
                     >
                       <MapPin className="w-3 h-3" />
                       Siteplan

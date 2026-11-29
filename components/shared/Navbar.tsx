@@ -128,8 +128,8 @@ export function Navbar() {
             isAdmin
               ? "bg-[#0F172A] text-white border-[#0F172A]"
               : isDeveloper
-              ? "bg-[#F0F6FF] text-[#005CE6] border-[#005CE6]/30"
-              : "bg-[#F0F6FF] text-[#005CE6] border-sky-200"
+              ? "bg-[#F8FAFC] text-[#005CE6] border-[#005CE6]/30"
+              : "bg-[#F8FAFC] text-[#005CE6] border-[#E2E8F0]"
           }`}>
             {isAdmin ? "Admin Portal" : isDeveloper ? "Developer Portal" : "User Portal"}
           </span>
@@ -195,7 +195,7 @@ export function Navbar() {
               <div className={`w-7 h-7 rounded-md font-bold text-xs flex items-center justify-center border ${
                 isAdmin
                   ? "bg-[#0F172A] text-white border-[#0F172A]"
-                  : "bg-[#F0F6FF] text-[#005CE6] border-[#005CE6]/30"
+                  : "bg-[#F8FAFC] text-[#005CE6] border-[#005CE6]/30"
               }`}>
                 {isAdmin ? "AD" : isDeveloper ? "DV" : "US"}
               </div>
@@ -218,7 +218,7 @@ export function Navbar() {
                   <div className="flex items-center justify-between">
                     <span className="text-xs font-extrabold text-[#0F172A]">{currentSession.fullName}</span>
                     <span className={`text-[9px] font-bold px-1.5 py-0.5 rounded border uppercase ${
-                      isAdmin ? "bg-[#0F172A] text-white border-[#0F172A]" : "bg-[#F0F6FF] text-[#005CE6] border-sky-200"
+                      isAdmin ? "bg-[#0F172A] text-white border-[#0F172A]" : "bg-[#F8FAFC] text-[#005CE6] border-[#E2E8F0]"
                     }`}>
                       {currentSession.role}
                     </span>
@@ -257,7 +257,7 @@ export function Navbar() {
                           }}
                           className={`flex items-center justify-between px-2 py-1 rounded text-xs transition-colors cursor-pointer text-left ${
                             isCurrent
-                              ? "bg-[#F0F6FF] font-bold text-[#005CE6]"
+                              ? "bg-[#F8FAFC] font-bold text-[#005CE6]"
                               : "hover:bg-[#F8FAFC] text-[#64748B] hover:text-[#0F172A]"
                           }`}
                         >
@@ -266,7 +266,7 @@ export function Navbar() {
                             className={`text-[8.5px] font-extrabold px-1 rounded uppercase ${
                               acc.role === "ADMIN"
                                 ? "bg-[#0F172A] text-white"
-                                : "bg-[#F0F6FF] text-[#005CE6]"
+                                : "bg-[#F8FAFC] text-[#005CE6]"
                             }`}
                           >
                             {acc.role}

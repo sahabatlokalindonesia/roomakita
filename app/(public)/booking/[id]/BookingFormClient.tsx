@@ -58,7 +58,7 @@ export function BookingFormClient({ property }: { property: DemoProperty }) {
             Data Calon Pembeli / Pemohon KPR
           </h2>
           {kavlingId && (
-            <span className="inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded bg-sky-100 text-[#0099E5] border border-sky-200">
+            <span className="inline-flex items-center gap-1 text-[11px] font-bold px-2 py-0.5 rounded bg-[#F1F5F9] text-[#0099E5] border border-[#E2E8F0]">
               <MapPin className="w-3 h-3" />
               Kavling: {kavlingId}
             </span>
@@ -138,7 +138,7 @@ export function BookingFormClient({ property }: { property: DemoProperty }) {
                 onClick={() => setPaymentMethod(m.id)}
                 className={`p-2.5 rounded-md border text-left transition-colors cursor-pointer ${
                   paymentMethod === m.id
-                    ? "bg-[#E0F2FE] border-[#0099E5] text-[#006397]"
+                    ? "bg-[#F8FAFC] border-[#0099E5] text-[#006397]"
                     : "bg-[#F8FAFC] border-[#E2E8F0] text-[#64748B] hover:bg-[#F1F5F9]"
                 }`}
               >

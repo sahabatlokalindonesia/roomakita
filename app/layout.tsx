@@ -34,7 +34,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body suppressHydrationWarning className="min-h-full w-full max-w-full overflow-x-hidden flex flex-col bg-[#F8FAFC] text-[#0F172A] font-sans text-sm selection:bg-[#E0F2FE] selection:text-[#006397]">
+      <body suppressHydrationWarning className="min-h-full w-full max-w-full overflow-x-hidden flex flex-col bg-[#F8FAFC] text-[#0F172A] font-sans text-sm selection:bg-[#F8FAFC] selection:text-[#006397]">
         {children}
         <CsAiAssistant />
       </body>

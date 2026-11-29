@@ -33,7 +33,7 @@ export default function ApprovalsPage() {
       {/* Page Header */}
       <div className="flex flex-col gap-1 pb-4 border-b border-[#E2E8F0]">
         <div className="flex items-center gap-2">
-          <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F0F6FF] text-[#005CE6] border border-[#005CE6]/20">
+          <span className="px-2 py-0.5 rounded text-[11px] font-bold bg-[#F8FAFC] text-[#005CE6] border border-[#005CE6]/20">
             Admin Back-Office
           </span>
           <span className="text-xs text-[#64748B]">Verifikasi &amp; Tata Kelola Enterprise</span>

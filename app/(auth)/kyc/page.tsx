@@ -34,7 +34,7 @@ export default function KycPage() {
       <main className="w-full max-w-3xl mx-auto px-4 md:px-6 py-8 flex flex-col gap-6 flex-1">
         <div className="flex flex-col gap-1 pb-4 border-b border-[#E2E8F0]">
           <div className="flex items-center gap-2">
-            <span className="px-2 py-0.5 rounded text-xs font-bold bg-[#E0F2FE] text-[#006397] border border-[#BAE6FD]">
+            <span className="px-2 py-0.5 rounded text-xs font-bold bg-[#F8FAFC] text-[#006397] border border-[#E2E8F0]">
               Validasi Dukcapil
             </span>
             <span className="text-xs text-[#64748B]">Kepatuhan OJK & Pajak</span>

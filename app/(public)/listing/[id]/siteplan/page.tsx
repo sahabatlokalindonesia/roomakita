@@ -40,7 +40,7 @@ export default async function SitePlanPage({
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-3">
             <div>
               <div className="flex items-center gap-2 mb-1">
-                <span className="text-[11px] font-extrabold uppercase px-2 py-0.5 rounded bg-sky-100 text-[#0099E5] border border-sky-200">
+                <span className="text-[11px] font-extrabold uppercase px-2 py-0.5 rounded bg-[#F1F5F9] text-[#0099E5] border border-[#E2E8F0]">
                   Siteplan Digital Resmi
                 </span>
                 <span className="text-[11px] text-[#64748B] flex items-center gap-1">

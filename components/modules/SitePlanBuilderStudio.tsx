@@ -927,7 +927,7 @@ export function SitePlanBuilderStudio({ propertyId, propertyTitle }: Props) {
           onPointerUp={handlePointerUp}
         >
           {/* Canvas Floating Overlay Controls */}
-          <div className="absolute top-3 left-3 z-10 flex items-center gap-1.5 bg-white/95 backdrop-blur-xs p-1.5 rounded-lg border border-[#E2E8F0] shadow-2xs">
+          <div className="absolute top-3 left-3 z-10 flex items-center gap-1.5 bg-white p-1.5 rounded-lg border border-[#E2E8F0] shadow-2xs">
             <button
               type="button"
               onClick={() => setShowGrid(!showGrid)}
@@ -939,7 +939,7 @@ export function SitePlanBuilderStudio({ propertyId, propertyTitle }: Props) {
             <button
               type="button"
               onClick={() => setSnapToGrid(!snapToGrid)}
-              className={`px-2 py-1 rounded text-xs font-semibold cursor-pointer ${snapToGrid ? "bg-sky-50 text-[#006397] border border-[#BAE6FD]" : "text-[#64748B]"
+              className={`px-2 py-1 rounded text-xs font-semibold cursor-pointer ${snapToGrid ? "bg-[#F8FAFC] text-[#006397] border border-[#E2E8F0]" : "text-[#64748B]"
                 }`}
             >
               Snap: {snapToGrid ? "ON" : "OFF"}
@@ -1417,7 +1417,7 @@ export function SitePlanBuilderStudio({ propertyId, propertyTitle }: Props) {
 
           {/* Active Polyline Helper Floating Badge */}
           {toolMode === "polyline" && activePolylinePoints.length > 0 && (
-            <div className="absolute top-14 left-3 z-20 flex items-center gap-2 bg-white/95 backdrop-blur-xs px-3 py-1.5 rounded-lg border border-[#0099E5] shadow-md text-xs">
+            <div className="absolute top-14 left-3 z-20 flex items-center gap-2 bg-white px-3 py-1.5 rounded-lg border border-[#0099E5] shadow-md text-xs">
               <span className="font-bold text-[#0F172A]">
                 Garis Berbelok: {activePolylinePoints.length} titik dibuat
               </span>
@@ -1440,7 +1440,7 @@ export function SitePlanBuilderStudio({ propertyId, propertyTitle }: Props) {
 
           {/* Selected Shape Mini Floating Toolbar */}
           {selectedShape && (
-            <div className="absolute top-3 right-3 z-20 flex items-center gap-2 bg-white/95 backdrop-blur-xs px-3 py-1.5 rounded-lg border border-[#0099E5] shadow-md text-xs">
+            <div className="absolute top-3 right-3 z-20 flex items-center gap-2 bg-white px-3 py-1.5 rounded-lg border border-[#0099E5] shadow-md text-xs">
               <span className="font-bold text-[#0099E5] uppercase tracking-wide">
                 Garis / Objek Terpilih
               </span>
@@ -1678,7 +1678,7 @@ export function SitePlanBuilderStudio({ propertyId, propertyTitle }: Props) {
               <button
                 type="button"
                 onClick={handleAddLotVertex}
-                className="w-full py-1.5 rounded border border-[#0099E5] bg-sky-50 text-[#006397] hover:bg-sky-100 text-[10px] font-bold cursor-pointer transition-colors"
+                className="w-full py-1.5 rounded border border-[#0099E5] bg-[#F8FAFC] text-[#006397] hover:bg-[#F1F5F9] text-[10px] font-bold cursor-pointer transition-colors"
               >
                 + Tambah Titik Sudut Poligon
               </button>
