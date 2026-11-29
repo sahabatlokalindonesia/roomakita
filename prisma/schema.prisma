@@ -1,0 +1,89 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum Role {
+  USER
+  ADMIN
+}
+
+enum StageStatus {
+  BOOKING_FEE      // Step 1
+  BERKAS_KPR       // Step 2
+  SLIK_OJK         // Step 3
+  SP3K_BANK        // Step 4
+  ESCROW_SYNC      // Step 5
+  AKAD_KREDIT      // Step 6
+  AJB_DISBURSE     // Step 7
+  BAST_KUNCI       // Step 8
+}
+
+model User {
+  id              String         @id @default(cuid())
+  salokaId        String         @unique
+  fullName        String
+  nik             String?        @unique
+  npwp            String?
+  role            Role           @default(USER)
+  referrerId      String?
+  referrer        User?          @relation("ReferralTree", fields: [referrerId], references: [id])
+  downlines       User[]         @relation("ReferralTree")
+  walletBalance   Decimal        @default(0) @db.Decimal(15, 2)
+  pendingEscrow   Decimal        @default(0) @db.Decimal(15, 2)
+  transactions    Transaction[]  @relation("BuyerTransactions")
+  ledgerEntries   WalletLedger[]
+  createdAt       DateTime       @default(now())
+}
+
+model Property {
+  id              String         @id @default(cuid())
+  title           String
+  developer       String
+  price           Decimal        @db.Decimal(15, 2)
+  certificateType String         // SHM / HGB
+  isVerified      Boolean        @default(false)
+  transactions    Transaction[]
+}
+
+model Transaction {
+  id              String         @id @default(cuid())
+  propertyId      String
+  property        Property       @relation(fields: [propertyId], references: [id])
+  buyerId         String
+  buyer           User           @relation("BuyerTransactions", fields: [buyerId], references: [id])
+  currentStage    StageStatus    @default(BOOKING_FEE)
+  bookingFeePaid  Boolean        @default(true)
+  holdExpiresAt   DateTime       // 6 bulan masa tahan
+  escrowAmount    Decimal        @default(0) @db.Decimal(15, 2)
+  approvals       ApprovalLog[]
+  createdAt       DateTime       @default(now())
+}
+
+model WalletLedger {
+  id              String         @id @default(cuid())
+  userId          String
+  user            User           @relation(fields: [userId], references: [id])
+  type            String         // CREDIT / DEBIT
+  amountGross     Decimal        @db.Decimal(15, 2)
+  taxDeduction    Decimal        @default(0) @db.Decimal(15, 2) // PPh21
+  amountNet       Decimal        @db.Decimal(15, 2)
+  description     String
+  isVested        Boolean        @default(false)
+  createdAt       DateTime       @default(now())
+}
+
+model ApprovalLog {
+  id              String         @id @default(cuid())
+  transactionId   String
+  transaction     Transaction    @relation(fields: [transactionId], references: [id])
+  makerId         String
+  checkerId       String?        // Four-eyes requirement
+  actionType      String         // PAYOUT_APPROVAL / AJB_SIGNOFF
+  isApproved      Boolean        @default(false)
+  createdAt       DateTime       @default(now())
+}
