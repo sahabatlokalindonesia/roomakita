@@ -116,13 +116,12 @@ export function Navbar() {
       <div className="h-14 w-full max-w-[1440px] mx-auto px-4 md:px-6 flex items-center justify-between gap-3">
         {/* Brand Logo */}
         <div className="flex items-center gap-3 shrink-0">
-          <Link href="/" className="flex items-center gap-2.5">
-            <div className={`w-7 h-7 rounded-md text-white flex items-center justify-center font-bold text-xs shadow-xs ${isAdmin ? "bg-[#0F172A]" : "bg-[#005CE6]"}`}>
-              RK
-            </div>
-            <span className="text-sm font-bold text-[#0F172A] tracking-tight">
-              RoomaKita<span className="text-[#005CE6]">.id</span>
-            </span>
+          <Link href="/" className="flex items-center gap-2">
+            <img
+              src="/images/logo-roomakita.webp"
+              alt="RoomaKita.com — Cara Baru Punya Rumah"
+              className="h-8 w-auto object-contain"
+            />
           </Link>
           <span className={`hidden sm:inline-block text-[10px] font-bold px-2 py-0.5 rounded border uppercase tracking-wider ${
             isAdmin

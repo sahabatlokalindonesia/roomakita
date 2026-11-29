@@ -182,9 +182,11 @@ export default function LoginPage() {
           {/* Left Column: Login Card & Role Switcher */}
           <div className="lg:col-span-5 bg-white rounded-lg border border-[#E2E8F0] p-6 sm:p-7 shadow-xs flex flex-col gap-6">
             <div className="text-left flex flex-col gap-1.5 pb-3 border-b border-[#E2E8F0]">
-              <div className="w-9 h-9 rounded-md bg-[#0099E5] text-white flex items-center justify-center font-bold text-sm shadow-xs mb-1">
-                RK
-              </div>
+              <img
+                src="/images/logo-roomakita.webp"
+                alt="RoomaKita.com"
+                className="h-9 w-auto object-contain self-start mb-1"
+              />
               <h2 className="text-lg font-bold text-[#0F172A] tracking-tight">
                 Masuk ke Akun RoomaKita
               </h2>

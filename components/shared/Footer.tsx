@@ -5,14 +5,13 @@ export function Footer() {
   return (
     <footer className="w-full bg-white border-t border-[#E2E8F0] py-8 px-4 md:px-8 mt-auto text-xs text-[#64748B]">
       <div className="max-w-[1440px] mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
-        <div className="flex items-center gap-2">
-          <div className="w-6 h-6 rounded bg-[#0099E5] text-white flex items-center justify-center font-bold text-xs">
-            RK
-          </div>
-          <span className="font-bold text-[#0F172A]">
-            RoomaKita.id
-          </span>
-          <span>• Platform Proptech & Kemitraan Properti Saloka</span>
+        <div className="flex items-center gap-3">
+          <img
+            src="/images/logo-roomakita.webp"
+            alt="RoomaKita.com"
+            className="h-7 w-auto object-contain"
+          />
+          <span>• Platform Proptech &amp; Kemitraan Properti Saloka</span>
         </div>
 
         <div className="flex items-center gap-6">
